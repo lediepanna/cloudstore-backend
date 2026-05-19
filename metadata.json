@@ -1,0 +1,6 @@
+{
+  "name": "CloudStore",
+  "description": "A modern e-commerce platform with product browsing, user authentication, and order management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

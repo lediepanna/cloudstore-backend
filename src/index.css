@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  /* IntelliJ Dark Theme Palette */
+  --color-ide-bg: #1e1f22;
+  --color-ide-surface: #2b2d30;
+  --color-ide-header: #2b2d30;
+  --color-ide-border: #393b40;
+  --color-ide-accent: #3574f0;
+  --color-ide-text-primary: #dfe1e5;
+  --color-ide-text-secondary: #6c707e;
+  --color-ide-input: #1e1f22;
+}
+
+body {
+  @apply bg-ide-bg text-ide-text-primary antialiased;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+::selection {
+  background-color: #214283;
+}
